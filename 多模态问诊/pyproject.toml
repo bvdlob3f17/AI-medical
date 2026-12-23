@@ -1,0 +1,41 @@
+[project]
+name = "zhiwen-intake"
+version = "1.1.1"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.34,<1",
+    "pydantic>=2.10,<3",
+    "sqlalchemy>=2.0.36,<2.1",
+    "psycopg[binary]>=3.2,<4",
+    "sherpa-onnx==1.13.8",
+    "sherpa-onnx-core==1.13.8; sys_platform == 'linux'",
+    "rapidocr-onnxruntime==1.4.4",
+    "pillow>=11",
+    "numpy>=2,<3",
+    "httpx>=0.29.0",
+    "python-dotenv>=1.1",
+    "onnxruntime>=1.28,<2",
+    "cryptography>=51.0.1",
+    "alembic>=1.20.1",
+    "pymupdf>=2.3",
+    "python-docx>=1.2.0",
+    "openpyxl>=3.1.5",
+    "python-multipart>=0.0.37",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "httpx>=0.28,<1",
+    "playwright>=1.50",
+    "ruff>=0.11",
+    "httpx2>=2.18.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 105

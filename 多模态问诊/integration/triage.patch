@@ -1,0 +1,29 @@
+--- a/frontend/src/components/ChatTriageView.tsx
++++ b/frontend/src/components/ChatTriageView.tsx
+@@ -161,6 +161,14 @@
+     setShowHistory(false);
+     run(() => api.getSession(sid), onSession);
+   }
++
++  // A consented consultation handoff contains only the existing session ID.
++  useEffect(() => {
++    const sid = new URLSearchParams(window.location.hash.slice(1)).get("consult");
++    if (!sid || !/^[a-f0-9]{16}$/.test(sid)) return;
++    window.history.replaceState(null, "", window.location.pathname + window.location.search);
++    loadSession(sid);
++  }, []);
+ 
+   function toggleMic() {
+     const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
+@@ -231,6 +239,11 @@
+               <option value="male">男</option>
+               <option value="female">女</option>
+             </select>
++            {["localhost", "127.0.0.1"].includes(window.location.hostname) && (
++              <a className="btn btn-ghost !py-1 !px-2.5 text-xs" href={window.location.port === "18000" ? "http://127.0.0.1:18017/" : "http://127.0.0.1:8017/"} target="_blank" rel="noreferrer">
++                多模态问诊
++              </a>
++            )}
+             <button className="btn btn-ghost !py-1 !px-2.5 text-xs" onClick={openHistory} data-testid="history-btn">
+               <History size={14} />历史
+             </button>

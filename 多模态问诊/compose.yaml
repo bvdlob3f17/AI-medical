@@ -1,0 +1,40 @@
+name: zhiwen
+services:
+  postgres:
+    image: postgres:17-bookworm
+    environment:
+      POSTGRES_DB: consult
+      POSTGRES_USER: consult
+      POSTGRES_PASSWORD: ${PG_PASSWORD:?set PG_PASSWORD to a long random hexadecimal string}
+    volumes:
+      - records:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U consult -d consult"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+  app:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      CONSULT_FAST_MODE: "${CONSULT_FAST_MODE:-1}"
+      CONSULT_DATABASE_URL: "postgresql+psycopg://consult:${PG_PASSWORD}@postgres/consult"
+      LLM_API_BASE: https://open.bigmodel.cn/api/paas/v4/chat/completions
+      LLM_API_KEY: "${LLM_API_KEY:-}"
+      LLM_MODEL: "${LLM_MODEL:-glm-5.3-flash}"
+      TRIAGE_URL: "${DOCKER_TRIAGE_URL:-http://host.docker.internal:8018}"
+      TRIAGE_WEB_URL: "${TRIAGE_WEB_URL:-http://127.0.0.1:8018}"
+    volumes:
+      - maas:/app/var
+    ports:
+      - "127.0.0.1:${CONSULT_PORT:-8017}:8017"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8017/api/v1/health',timeout=3)"]
+      interval: 10s
+      timeout: 4s
+      retries: 8
+volumes:
+  maas:
+  records:

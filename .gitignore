@@ -1,0 +1,46 @@
+# Local secrets, user settings and private service data
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.ticket
+*.token
+providers.json
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.pid
+*.part
+*.bak
+*.dump
+*.zip
+*.tar*
+*.sql.gz
+*.safetensors
+*.onnx
+.local/
+var/
+release/
+models/
+# Build and tooling
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage*
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Local research reference
+/智慧导诊/蚂蚁阿福智能导诊功能.jpg

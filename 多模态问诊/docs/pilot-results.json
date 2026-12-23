@@ -1,0 +1,263 @@
+{
+  "version": "1.1.0",
+  "scope": "Windows local synthetic workload, five requests per round, no real external models. See PILOT.md.",
+  "sqlite_baseline": "before",
+  "sqlite_optimized": [
+    "after2",
+    "60",
+    "100",
+    "retry"
+  ],
+  "runs": {
+    "before": {
+      "users": 40,
+      "rounds": 5,
+      "seconds": 7.59,
+      "successful_rps": 131.75,
+      "failed_iterations": {},
+      "ms": {
+        "bootstrap": {
+          "n": 200,
+          "50": 317.5,
+          "95": 531.7,
+          "99": 561.3
+        },
+        "turn": {
+          "n": 200,
+          "50": 363.3,
+          "95": 1288.8,
+          "99": 2721.8
+        },
+        "read": {
+          "n": 200,
+          "50": 181.7,
+          "95": 244.0,
+          "99": 362.6
+        },
+        "guide": {
+          "n": 200,
+          "50": 28.6,
+          "95": 250.8,
+          "99": 304.5
+        },
+        "delete": {
+          "n": 200,
+          "50": 203.0,
+          "95": 726.4,
+          "99": 1838.8
+        }
+      }
+    },
+    "after2": {
+      "users": 40,
+      "rounds": 5,
+      "seconds": 5.19,
+      "successful_rps": 192.85,
+      "failed_iterations": {},
+      "ms": {
+        "bootstrap": {
+          "n": 200,
+          "50": 167.6,
+          "95": 410.0,
+          "99": 417.8
+        },
+        "turn": {
+          "n": 200,
+          "50": 204.4,
+          "95": 498.3,
+          "99": 672.7
+        },
+        "read": {
+          "n": 200,
+          "50": 163.9,
+          "95": 209.5,
+          "99": 228.0
+        },
+        "guide": {
+          "n": 200,
+          "50": 150.9,
+          "95": 285.4,
+          "99": 292.3
+        },
+        "delete": {
+          "n": 200,
+          "50": 192.4,
+          "95": 366.6,
+          "99": 667.6
+        }
+      }
+    },
+    "60": {
+      "users": 60,
+      "rounds": 5,
+      "seconds": 7.41,
+      "successful_rps": 202.44,
+      "failed_iterations": {},
+      "ms": {
+        "bootstrap": {
+          "n": 300,
+          "50": 227.3,
+          "95": 568.1,
+          "99": 606.4
+        },
+        "turn": {
+          "n": 300,
+          "50": 303.8,
+          "95": 706.8,
+          "99": 1014.1
+        },
+        "read": {
+          "n": 300,
+          "50": 230.2,
+          "95": 270.7,
+          "99": 290.9
+        },
+        "guide": {
+          "n": 300,
+          "50": 227.4,
+          "95": 423.1,
+          "99": 437.0
+        },
+        "delete": {
+          "n": 300,
+          "50": 251.6,
+          "95": 552.7,
+          "99": 1141.1
+        }
+      }
+    },
+    "100": {
+      "users": 100,
+      "rounds": 5,
+      "seconds": 12.61,
+      "successful_rps": 193.17,
+      "failed_iterations": {
+        "turn:503": 16
+      },
+      "ms": {
+        "bootstrap": {
+          "n": 500,
+          "50": 417.1,
+          "95": 990.6,
+          "99": 1050.3
+        },
+        "turn": {
+          "n": 484,
+          "50": 489.8,
+          "95": 1046.8,
+          "99": 1615.6
+        },
+        "read": {
+          "n": 484,
+          "50": 421.4,
+          "95": 486.3,
+          "99": 515.5
+        },
+        "guide": {
+          "n": 484,
+          "50": 440.2,
+          "95": 761.8,
+          "99": 776.8
+        },
+        "delete": {
+          "n": 484,
+          "50": 445.1,
+          "95": 888.4,
+          "99": 1749.0
+        }
+      }
+    },
+    "retry": {
+      "users": 100,
+      "retried": 10,
+      "rounds": 5,
+      "seconds": 12.42,
+      "successful_rps": 201.24,
+      "failed_iterations": {},
+      "ms": {
+        "bootstrap": {
+          "n": 500,
+          "50": 376.3,
+          "95": 973.0,
+          "99": 1019.5
+        },
+        "turn": {
+          "n": 500,
+          "50": 461.8,
+          "95": 1205.0,
+          "99": 3007.8
+        },
+        "read": {
+          "n": 500,
+          "50": 389.3,
+          "95": 470.6,
+          "99": 528.2
+        },
+        "guide": {
+          "n": 500,
+          "50": 340.9,
+          "95": 680.3,
+          "99": 797.5
+        },
+        "delete": {
+          "n": 500,
+          "50": 421.2,
+          "95": 882.6,
+          "99": 2021.1
+        }
+      }
+    },
+    "postgres_dual": {
+      "users": 100,
+      "retried": 0,
+      "rounds": 5,
+      "seconds": 13.08,
+      "successful_rps": 191.07,
+      "failed_iterations": {},
+      "ms": {
+        "bootstrap": {
+          "n": 500,
+          "50": 512.6,
+          "95": 982.0,
+          "99": 1075.5
+        },
+        "turn": {
+          "n": 500,
+          "50": 546.4,
+          "95": 772.6,
+          "99": 864.3
+        },
+        "read": {
+          "n": 500,
+          "50": 474.2,
+          "95": 603.0,
+          "99": 650.6
+        },
+        "guide": {
+          "n": 500,
+          "50": 479.9,
+          "95": 708.1,
+          "99": 793.3
+        },
+        "delete": {
+          "n": 500,
+          "50": 453.5,
+          "95": 573.1,
+          "99": 620.7
+        }
+      }
+    }
+  },
+  "postgres_checks": [
+    "Shared RPM, stream lock, cache cost OK. Synthetic SSE delta 129.2ms done 694.4ms",
+    "PII and initial write OK",
+    "Cross-browser isolation OK",
+    "Two primary processes stopped, both sessions recovered; replay + follow-up OK",
+    "Metrics and replica isolation OK"
+  ],
+  "tls_checks": [
+    "TLS, secure cookies, paired guide handoff, SSE and management isolation OK",
+    "HTTPS browser model refresh and return to original chat OK",
+    "NGINX failover reads on surviving nodes OK"
+  ]
+}

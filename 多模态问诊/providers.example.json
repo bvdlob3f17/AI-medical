@@ -1,0 +1,14 @@
+[
+  {
+    "name": "qwen3-vl:8b",
+    "endpoint": "http://127.0.0.1:11434/v1/chat/completions",
+    "vision": true
+  },
+  {
+    "name": "your-model",
+    "endpoint": "https://gateway.example.org/v1/chat/completions",
+    "key_env": "MODEL_TEAM_KEY",
+    "vision": false,
+    "structured": true
+  }
+]

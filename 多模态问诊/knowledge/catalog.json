@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "policy": {
+    "minimum": 0.74,
+    "requested": 0.6,
+    "margin": 0.11
+  },
+  "topics": [
+    {
+      "id": "report",
+      "title": "看懂检验报告",
+      "source": "深圳市人民政府",
+      "url": "https://www.sz.gov.cn/ztfw/ylws/wyw_183957/ywzsk_184570/content/mpost_11026644.html",
+      "terms": [
+        "体检报告",
+        "体检单",
+        "检验报告",
+        "检查报告",
+        "化验单",
+        "血常规",
+        "参考区间",
+        "参考范围",
+        "检验单",
+        "报告",
+        "血红蛋白"
+      ],
+      "actions": [
+        "怎么看",
+        "看懂",
+        "解读",
+        "怎么读",
+        "如何看",
+        "什么意思",
+        "读懂",
+        "箭头",
+        "怎么看懂",
+        "怎么看待"
+      ],
+      "query": "laboratory tests",
+      "relevant": [
+        "laboratory tests"
+      ],
+      "steps": [
+        [
+          "找到项目",
+          "核对检查项目和采样日期"
+        ],
+        [
+          "连同单位看结果",
+          "把数值和单位放在一起读"
+        ],
+        [
+          "对照本次参考区间",
+          "箭头只作提示，请医生结合情况解释"
+        ]
+      ],
+      "revision": 1,
+      "enabled": true,
+      "reviewBy": "2027-12-31"
+    },
+    {
+      "id": "pressure",
+      "title": "在家测量血压",
+      "source": "美国心脏协会",
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home",
+      "terms": [
+        "量血压",
+        "测血压",
+        "血压",
+        "袖带",
+        "血压计"
+      ],
+      "actions": [
+        "测",
+        "量血压",
+        "姿势",
+        "放哪",
+        "佩戴",
+        "记录",
+        "在家",
+        "怎么用"
+      ],
+      "query": "blood pressure measurement",
+      "relevant": [
+        "high blood pressure",
+        "blood pressure"
+      ],
+      "steps": [
+        [
+          "先安静休息",
+          "测量前安静休息至少 5 分钟"
+        ],
+        [
+          "让手臂有支撑",
+          "上臂裸露，袖带中部与心脏同高"
+        ],
+        [
+          "记下结果",
+          "测量时不交谈，记录时间和读数"
+        ]
+      ],
+      "revision": 1,
+      "enabled": true,
+      "reviewBy": "2027-12-31"
+    },
+    {
+      "id": "sleep",
+      "title": "写一份睡眠日记",
+      "source": "美国国家心肺血液研究所",
+      "url": "https://www.nhlbi.nih.gov/resources/sleep-diary",
+      "terms": [
+        "睡眠",
+        "失眠",
+        "睡不着",
+        "入睡",
+        "夜醒",
+        "早醒",
+        "睡不好"
+      ],
+      "actions": [
+        "日记",
+        "记录",
+        "表格",
+        "怎么记",
+        "整理",
+        "统计"
+      ],
+      "query": "sleep disorders",
+      "relevant": [
+        "sleep disorders",
+        "insomnia"
+      ],
+      "steps": [
+        [
+          "起床后回顾",
+          "记下昨晚入睡和今早起床的时间"
+        ],
+        [
+          "标注夜间睡眠",
+          "记录夜醒和醒来后的感受"
+        ],
+        [
+          "补充白天状态",
+          "记录困倦和咖啡因摄入情况"
+        ]
+      ],
+      "revision": 1,
+      "enabled": true,
+      "reviewBy": "2027-12-31"
+    },
+    {
+      "id": "cough",
+      "title": "咳嗽就诊前怎么记录",
+      "source": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/003072.htm",
+      "terms": [
+        "咳嗽",
+        "干咳",
+        "咳痰",
+        "夜咳"
+      ],
+      "actions": [
+        "记录",
+        "准备",
+        "怎么说",
+        "描述",
+        "怎么记",
+        "整理",
+        "就诊前",
+        "告诉医生"
+      ],
+      "query": "cough",
+      "relevant": [
+        "cough"
+      ],
+      "steps": [
+        [
+          "从什么时候开始",
+          "记下第一次出现和持续的时间"
+        ],
+        [
+          "咳嗽有什么特点",
+          "是干咳还是有痰，何时更明显"
+        ],
+        [
+          "补充其他情况",
+          "带上伴随不适和近期用药记录"
+        ]
+      ],
+      "revision": 1,
+      "enabled": true,
+      "reviewBy": "2027-12-31"
+    }
+  ]
+}

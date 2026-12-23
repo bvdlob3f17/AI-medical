@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f3fbfb">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>知问健康 · 多模态问诊与智慧导诊</title>
+  <meta name="description" content="用虚构案例体验智能问诊、选科追问、知识图解和视频，了解知问健康的 MaaS 管理平台。">
+  <link rel="icon" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./fixtures.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="brand" href="#cough"><img src="./assets/mark.svg" width="39" height="39" alt="">知问健康</a>
+      <nav aria-label="体验切换">
+        <a href="#cough" id="consult"><svg viewBox="0 0 24 24"><path d="M6 3H3v6a6 6 0 0 0 12 0V3h-3M9 15v1a5 5 0 0 0 10 0v-3"/><circle cx="19" cy="10.5" r="2.5"/></svg>智能问诊</a>
+        <a href="#maas-gallery" id="admin"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>MaaS 管理台</a>
+      </nav>
+      <a class="repo" href="https://github.com/bvdlob3f17/AI-medical" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+    </div>
+  </header>
+  <main id="app"><noscript>请打开 JavaScript 以体验虚构案例。</noscript></main>
+  <footer><svg viewBox="0 0 24 24"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6zM8 12l3 3 5-6"/></svg>仅供产品演示，使用虚构案例，不能替代医生诊断。</footer>
+  <dialog aria-labelledby="title"><div class="line"><h2 id="title"></h2><button class="plain" id="close" aria-label="关闭">✕</button></div><div id="sheet"></div></dialog>
+</body>
+</html>
